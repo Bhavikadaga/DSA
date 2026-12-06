@@ -5,8 +5,8 @@ public class SqrRoot786 {
         int ans = 0;
         while(low <= high){
             int mid = low + (high - low) / 2;
-            long sqr = (long) mid * mid;
-            if(sqr <= n){
+            int sqr = mid * mid;
+            if(mid * mid <= n){
                 ans = mid;
                 low = mid + 1;
             }else{
@@ -17,6 +17,6 @@ public class SqrRoot786 {
     }
     public static void main(String[] args) {
         SqrRoot786 sqr = new SqrRoot786();
-        System.out.println(sqr.sqrRootNumb(33));
+        System.out.println(sqr.sqrRootNumb(2147395599));
     }
 }
