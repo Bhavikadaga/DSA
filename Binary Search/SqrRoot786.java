@@ -6,7 +6,7 @@ public class SqrRoot786 {
         while(low <= high){
             int mid = low + (high - low) / 2;
             int sqr = mid * mid;
-            if(mid * mid <= n){
+            if(sqr <= n){
                 ans = mid;
                 low = mid + 1;
             }else{
