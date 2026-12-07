@@ -22,7 +22,7 @@ public class SmallestDivisor340 {
         for(int i = 0; i < nums.length; i++){
             max = Math.max(max, nums[i]);
         }
-        int low = 0;
+        int low = 1;
         int high = max; 
         int ans = max;
         while (low <= high) {
